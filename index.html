@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inderpreet Singh | Software Developer Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#2563eb', // Royal Blue
+                        secondary: '#1e293b', // Slate 800
+                        accent: '#3b82f6', // Blue 500
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
+        .hero-bg {
+            background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+    <!-- Navigation -->
+    <nav class="bg-white shadow-sm fixed w-full z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <span class="text-2xl font-bold text-primary">IS</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="text-slate-600 hover:text-primary transition">Home</a>
+                    <a href="#about" class="text-slate-600 hover:text-primary transition">About</a>
+                    <a href="#skills" class="text-slate-600 hover:text-primary transition">Skills</a>
+                    <a href="#projects" class="text-slate-600 hover:text-primary transition">Projects</a>
+                    <a href="#experience" class="text-slate-600 hover:text-primary transition">Experience</a>
+                    <a href="#contact" class="bg-primary text-white px-4 py-2 rounded-md hover:bg-blue-700 transition">Contact Me</a>
+                </div>
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-slate-600 hover:text-primary focus:outline-none">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+            <a href="#home" class="block px-4 py-2 text-slate-600 hover:bg-slate-50">Home</a>
+            <a href="#about" class="block px-4 py-2 text-slate-600 hover:bg-slate-50">About</a>
+            <a href="#skills" class="block px-4 py-2 text-slate-600 hover:bg-slate-50">Skills</a>
+            <a href="#projects" class="block px-4 py-2 text-slate-600 hover:bg-slate-50">Projects</a>
+            <a href="#contact" class="block px-4 py-2 text-primary font-semibold hover:bg-slate-50">Contact Me</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-bg min-h-screen flex items-center pt-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col-reverse md:flex-row items-center">
+            <div class="md:w-1/2 mt-8 md:mt-0 text-center md:text-left">
+                <h2 class="text-accent font-semibold tracking-wide uppercase text-sm mb-2">Portfolio</h2>
+                <h1 class="text-4xl md:text-6xl font-bold text-secondary mb-4 leading-tight">
+                    Hi, I'm <span class="text-primary">Inderpreet Singh</span>
+                </h1>
+                <p class="text-xl text-slate-600 mb-8 max-w-lg mx-auto md:mx-0">
+                    Software Developer & Database Administrator. I bridge the gap between complex code and operational efficiency.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+                    <a href="#projects" class="px-8 py-3 bg-primary text-white rounded-lg hover:bg-blue-700 transition font-medium shadow-lg hover:shadow-xl text-center">
+                        View My Work
+                    </a>
+                    <a href="#contact" class="px-8 py-3 border border-slate-300 bg-white text-slate-700 rounded-lg hover:bg-slate-50 transition font-medium text-center">
+                        Contact Me
+                    </a>
+                </div>
+                <div class="mt-8 flex gap-6 justify-center md:justify-start text-slate-400">
+                    <a href="www.linkedin.com/in/inderpreet-singh-320114323" class="hover:text-primary transition text-2xl"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" class="hover:text-primary transition text-2xl"><i class="fab fa-github"></i></a>
+                    <a href="mailto:inderpreet409@gmail.com" class="hover:text-primary transition text-2xl"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+            <div class="md:w-1/2 flex justify-center">
+                <!-- Placeholder for profile image -->
+                <div class="relative w-64 h-64 md:w-80 md:h-80 rounded-full bg-blue-200 flex items-center justify-center overflow-hidden border-4 border-white shadow-2xl">
+                    <img src="your-photo.jpg" alt="Inderpreet Singh" class="object-cover w-full h-full">
+                    <!-- Replace the above <i> tag with: <img src="your-photo.jpg" alt="Inderpreet Singh" class="object-cover w-full h-full"> -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-secondary">About Me</h2>
+                <div class="w-20 h-1 bg-primary mx-auto mt-4 rounded-full"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h3 class="text-2xl font-bold text-secondary mb-4">Engineering Mindset, Leadership Soul</h3>
+                    <p class="text-slate-600 mb-6 leading-relaxed">
+                        I hold a <strong>Master of Engineering in Computer Science</strong> and a Post-Grad Diploma in <strong>Database Administration</strong>. My career has been a journey through rigorous software development, quality assurance, and high-level operational leadership.
+                    </p>
+                    <p class="text-slate-600 mb-6 leading-relaxed">
+                        Currently, I lead fulfillment operations at Go Bolt, where I apply data-driven logic to optimize logistics. However, my core passion lies in building software—whether it's refactoring legacy systems at Xenial or creating custom web solutions for freelance clients.
+                    </p>
+                    <div class="grid grid-cols-2 gap-4 mt-8">
+                        <div class="p-4 bg-slate-50 rounded-lg border border-slate-100 text-center">
+                            <span class="block text-3xl font-bold text-primary mb-1">M.Eng</span>
+                            <span class="text-sm text-slate-500">Computer Science</span>
+                        </div>
+                        <div class="p-4 bg-slate-50 rounded-lg border border-slate-100 text-center">
+                            <span class="block text-3xl font-bold text-primary mb-1">PG</span>
+                            <span class="text-sm text-slate-500">Database Admin</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative">
+                    <div class="absolute inset-0 bg-blue-100 rounded-lg transform rotate-3"></div>
+                    <div class="relative bg-white p-8 rounded-lg shadow-xl border border-slate-100">
+                        <ul class="space-y-4">
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
+                                <div>
+                                    <h4 class="font-semibold text-secondary">Full Stack Capabilities</h4>
+                                    <p class="text-sm text-slate-500">HTML5, CSS3, JavaScript, SQL Server</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
+                                <div>
+                                    <h4 class="font-semibold text-secondary">Quality Assurance</h4>
+                                    <p class="text-sm text-slate-500">Unit testing, debugging, and legacy code refactoring</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
+                                <div>
+                                    <h4 class="font-semibold text-secondary">Operational Leadership</h4>
+                                    <p class="text-sm text-slate-500">Team management, process improvement, SLA tracking</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-secondary">Technical Skills</h2>
+                <div class="w-20 h-1 bg-primary mx-auto mt-4 rounded-full"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Frontend -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100 card-hover transition duration-300">
+                    <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center text-primary mb-6">
+                        <i class="fas fa-code text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-secondary mb-4">Frontend Development</h3>
+                    <div class="space-y-3">
+                        <div class="flex justify-between items-center mb-1">
+                            <span class="text-sm font-medium text-slate-700">HTML5 & CSS3</span>
+                            <span class="text-xs text-slate-500">Advanced</span>
+                        </div>
+                        <div class="w-full bg-slate-200 rounded-full h-2">
+                            <div class="bg-primary h-2 rounded-full" style="width: 90%"></div>
+                        </div>
+                        
+                        <div class="flex justify-between items-center mb-1 mt-3">
+                            <span class="text-sm font-medium text-slate-700">JavaScript</span>
+                            <span class="text-xs text-slate-500">Intermediate</span>
+                        </div>
+                        <div class="w-full bg-slate-200 rounded-full h-2">
+                            <div class="bg-primary h-2 rounded-full" style="width: 75%"></div>
+                        </div>
+
+                        <div class="flex justify-between items-center mb-1 mt-3">
+                            <span class="text-sm font-medium text-slate-700">UI/UX Design</span>
+                            <span class="text-xs text-slate-500">Intermediate</span>
+                        </div>
+                        <div class="w-full bg-slate-200 rounded-full h-2">
+                            <div class="bg-primary h-2 rounded-full" style="width: 80%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Backend & DB -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100 card-hover transition duration-300">
+                    <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center text-primary mb-6">
+                        <i class="fas fa-database text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-secondary mb-4">Backend & Database</h3>
+                    <div class="space-y-3">
+                        <div class="flex justify-between items-center mb-1">
+                            <span class="text-sm font-medium text-slate-700">Database Admin</span>
+                            <span class="text-xs text-slate-500">Advanced</span>
+                        </div>
+                        <div class="w-full bg-slate-200 rounded-full h-2">
+                            <div class="bg-primary h-2 rounded-full" style="width: 85%"></div>
+                        </div>
+                        
+                        <div class="flex justify-between items-center mb-1 mt-3">
+                            <span class="text-sm font-medium text-slate-700">SQL Server</span>
+                            <span class="text-xs text-slate-500">Advanced</span>
+                        </div>
+                        <div class="w-full bg-slate-200 rounded-full h-2">
+                            <div class="bg-primary h-2 rounded-full" style="width: 85%"></div>
+                        </div>
+
+                        <div class="flex justify-between items-center mb-1 mt-3">
+                            <span class="text-sm font-medium text-slate-700">OOP & Algorithms</span>
+                            <span class="text-xs text-slate-500">Advanced</span>
+                        </div>
+                        <div class="w-full bg-slate-200 rounded-full h-2">
+                            <div class="bg-primary h-2 rounded-full" style="width: 80%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tools & Soft Skills -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100 card-hover transition duration-300">
+                    <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center text-primary mb-6">
+                        <i class="fas fa-tools text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-secondary mb-4">Tools & Process</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-slate-100 text-slate-600 rounded-full text-sm">Git</span>
+                        <span class="px-3 py-1 bg-slate-100 text-slate-600 rounded-full text-sm">JIRA</span>
+                        <span class="px-3 py-1 bg-slate-100 text-slate-600 rounded-full text-sm">SDLC</span>
+                        <span class="px-3 py-1 bg-slate-100 text-slate-600 rounded-full text-sm">Agile</span>
+                        <span class="px-3 py-1 bg-slate-100 text-slate-600 rounded-full text-sm">Unit Testing</span>
+                        <span class="px-3 py-1 bg-slate-100 text-slate-600 rounded-full text-sm">Team Leadership</span>
+                        <span class="px-3 py-1 bg-slate-100 text-slate-600 rounded-full text-sm">QA Analysis</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects / Work Highlights Section -->
+    <section id="projects" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-secondary">Key Projects & Work</h2>
+                <div class="w-20 h-1 bg-primary mx-auto mt-4 rounded-full"></div>
+                <p class="mt-4 text-slate-600">A selection of my technical work and academic research.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Project 1: Xenial -->
+                <div class="bg-white rounded-xl overflow-hidden border border-slate-200 shadow-md card-hover transition duration-300 flex flex-col">
+                    <div class="h-48 bg-gradient-to-r from-blue-600 to-blue-800 flex items-center justify-center text-white">
+                        <i class="fas fa-laptop-code text-5xl"></i>
+                    </div>
+                    <div class="p-6 flex-grow">
+                        <div class="text-xs font-bold text-primary mb-2 uppercase tracking-wide">Enterprise Software</div>
+                        <h3 class="text-xl font-bold text-secondary mb-2">Legacy Code Optimization</h3>
+                        <p class="text-slate-600 text-sm mb-4">
+                            Refactored codebase for Global Payments (Xenial) to comply with modern design standards. Collaborated with PMs on milestone updates and identified bugs in a live environment.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="text-xs bg-blue-50 text-blue-600 px-2 py-1 rounded">SDLC</span>
+                            <span class="text-xs bg-blue-50 text-blue-600 px-2 py-1 rounded">QA Testing</span>
+                            <span class="text-xs bg-blue-50 text-blue-600 px-2 py-1 rounded">Debugging</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: Freelance -->
+                <div class="bg-white rounded-xl overflow-hidden border border-slate-200 shadow-md card-hover transition duration-300 flex flex-col">
+                    <div class="h-48 bg-gradient-to-r from-slate-700 to-slate-900 flex items-center justify-center text-white">
+                        <i class="fas fa-palette text-5xl"></i>
+                    </div>
+                    <div class="p-6 flex-grow">
+                        <div class="text-xs font-bold text-primary mb-2 uppercase tracking-wide">Web Development</div>
+                        <h3 class="text-xl font-bold text-secondary mb-2">Freelance Web Design</h3>
+                        <p class="text-slate-600 text-sm mb-4">
+                            Designed and built layouts for multiple clients including Koolatron. Focused on responsive HTML5/CSS3 implementation, site performance boosting, and UI/UX redesigns.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="text-xs bg-blue-50 text-blue-600 px-2 py-1 rounded">HTML5</span>
+                            <span class="text-xs bg-blue-50 text-blue-600 px-2 py-1 rounded">CSS3</span>
+                            <span class="text-xs bg-blue-50 text-blue-600 px-2 py-1 rounded">Web Performance</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3: Thesis -->
+                <div class="bg-white rounded-xl overflow-hidden border border-slate-200 shadow-md card-hover transition duration-300 flex flex-col">
+                    <div class="h-48 bg-gradient-to-r from-indigo-600 to-purple-600 flex items-center justify-center text-white">
+                        <i class="fas fa-shield-alt text-5xl"></i>
+                    </div>
+                    <div class="p-6 flex-grow">
+                        <div class="text-xs font-bold text-primary mb-2 uppercase tracking-wide">Academic Research</div>
+                        <h3 class="text-xl font-bold text-secondary mb-2">WSN Security Thesis</h3>
+                        <p class="text-slate-600 text-sm mb-4">
+                            "Mutual Authentication Technique for Detection of Malicious Nodes in Wireless Sensor Networks." Published in the International Journal of Engineering & Technology.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="text-xs bg-blue-50 text-blue-600 px-2 py-1 rounded">Algorithms</span>
+                            <span class="text-xs bg-blue-50 text-blue-600 px-2 py-1 rounded">Security</span>
+                            <span class="text-xs bg-blue-50 text-blue-600 px-2 py-1 rounded">Research</span>
+                        </div>
+                        <a href="https://www.sciencepubco.com/index.php/ijet/article/view/12718" target="_blank" class="text-primary text-sm font-semibold hover:underline mt-auto inline-block">Read Publication &rarr;</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Timeline -->
+    <section id="experience" class="py-20 bg-slate-50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-secondary">Experience Timeline</h2>
+                <div class="w-20 h-1 bg-primary mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <div class="relative border-l-4 border-blue-200 ml-4 md:ml-0 space-y-12">
+                
+                <!-- Job 1 -->
+                <div class="relative flex flex-col md:flex-row items-start md:items-center group">
+                    <div class="absolute -left-3 md:left-auto md:right-1/2 md:mr-8 w-6 h-6 bg-primary rounded-full border-4 border-white shadow-md"></div>
+                    <div class="ml-8 md:ml-0 md:w-1/2 md:pr-16 text-left md:text-right">
+                        <span class="text-primary font-bold text-sm">Aug 2022 - Present</span>
+                        <h3 class="text-xl font-bold text-secondary">Team Leader (Fulfillment)</h3>
+                        <p class="text-slate-500 font-medium">Go Bolt, Markham</p>
+                    </div>
+                    <div class="hidden md:block md:w-1/2 md:pl-16">
+                        <p class="text-slate-600 text-sm">Leading inbound operations, managing SLAs, and optimizing logistics workflows through data analysis.</p>
+                    </div>
+                     <!-- Mobile description -->
+                     <div class="ml-8 mt-2 md:hidden">
+                        <p class="text-slate-600 text-sm">Leading inbound operations, managing SLAs, and optimizing logistics workflows through data analysis.</p>
+                    </div>
+                </div>
+
+                <!-- Job 2 -->
+                <div class="relative flex flex-col md:flex-row items-start md:items-center group">
+                    <div class="absolute -left-3 md:left-auto md:right-1/2 md:mr-8 w-6 h-6 bg-white border-4 border-blue-300 rounded-full shadow-md"></div>
+                    <div class="ml-8 md:ml-0 md:w-1/2 md:pr-16 text-left md:text-right md:order-1">
+                        <!-- Spacer for alternating layout -->
+                         <div class="hidden md:block">
+                            <p class="text-slate-600 text-sm">Code review, SDLC management, and QA testing for payment software solutions.</p>
+                         </div>
+                    </div>
+                    <div class="md:w-1/2 md:pl-16 md:order-2">
+                        <span class="text-primary font-bold text-sm">Jan 2022 - Apr 2022</span>
+                        <h3 class="text-xl font-bold text-secondary">Assoc. Software Developer</h3>
+                        <p class="text-slate-500 font-medium">Xenial (Global Payments)</p>
+                         <!-- Mobile description -->
+                         <div class="mt-2 md:hidden">
+                            <p class="text-slate-600 text-sm">Code review, SDLC management, and QA testing for payment software solutions.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Job 3 -->
+                <div class="relative flex flex-col md:flex-row items-start md:items-center group">
+                    <div class="absolute -left-3 md:left-auto md:right-1/2 md:mr-8 w-6 h-6 bg-white border-4 border-blue-300 rounded-full shadow-md"></div>
+                    <div class="ml-8 md:ml-0 md:w-1/2 md:pr-16 text-left md:text-right">
+                        <span class="text-primary font-bold text-sm">Nov 2021 - Jan 2022</span>
+                        <h3 class="text-xl font-bold text-secondary">Technical Support Rep</h3>
+                        <p class="text-slate-500 font-medium">Gatestone</p>
+                    </div>
+                    <div class="hidden md:block md:w-1/2 md:pl-16">
+                        <p class="text-slate-600 text-sm">Hardware/Software configuration support and complex troubleshooting.</p>
+                    </div>
+                     <!-- Mobile description -->
+                     <div class="ml-8 mt-2 md:hidden">
+                        <p class="text-slate-600 text-sm">Hardware/Software configuration support and complex troubleshooting.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl font-bold text-secondary mb-8">Let's Connect</h2>
+            <p class="text-slate-600 mb-8">
+                I am currently open to Software Development and Engineering opportunities. If you are looking for a developer who understands both code and business operations, I'd love to chat.
+            </p>
+            <div class="flex flex-col md:flex-row justify-center gap-6">
+                <a  class="flex items-center justify-center gap-3 px-6 py-4 bg-slate-100 rounded-lg hover:bg-slate-200 transition text-secondary font-medium">
+                    <i class="fas fa-phone text-primary"></i>
+                    +14388363016
+                </a>
+                <a href="mailto:inderpreet409@gmail.com" class="flex items-center justify-center gap-3 px-6 py-4 bg-slate-100 rounded-lg hover:bg-slate-200 transition text-secondary font-medium">
+                    <i class="fas fa-envelope text-primary"></i>
+                    inderpreet409@gmail.com
+                </a>
+                <a href="www.linkedin.com/in/inderpreet-singh-320114323" class="flex items-center justify-center gap-3 px-6 py-4 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition font-medium shadow-lg hover:shadow-xl">
+                    <i class="fab fa-linkedin"></i>
+                    Connect on LinkedIn
+                </a>
+            </div>
+            <p class="mt-8 text-sm text-slate-400">
+                Scarborough, Ontario, Canada
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-secondary text-slate-400 py-8">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <p>&copy; 2025 Inderpreet Singh. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        // Smooth Scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                menu.classList.add('hidden'); // Close mobile menu on click
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
